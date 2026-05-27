@@ -1,0 +1,42 @@
+### Listar usuarios
+GET http://localhost:8081/api/usuarios
+
+### Obtener usuario por ID
+GET http://localhost:8081/api/usuarios/1
+
+### Crear nuevo usuario
+POST http://localhost:8081/api/usuarios
+Content-Type: application/json
+
+{
+    "correo": "juan@example.com",
+    "nombre": "Juan Pérez",
+    "edad": 30,
+    "password": "123456",
+    "telefono": "987654321",
+    "pais_origen": "Perú",
+    "idioma_preferido": "Español",
+    "fecha_creacion": "2025-01-01T12:00:00",
+    "rol": "user",
+    "tipo_experiencia": "aventura"
+}
+
+### Actualizar usuario existente
+PUT http://localhost:8081/api/usuarios/1
+Content-Type: application/json
+
+{
+    "correo": "juan.perez@example.com",
+    "nombre": "Juan Pérez Actualizado",
+    "edad": 31,
+    "password": "nuevaClave",
+    "telefono": "123456789",
+    "pais_origen": "Chile",
+    "idioma_preferido": "Inglés",
+    "fecha_creacion": "2025-01-01T12:00:00",
+    "rol": "admin",
+    "tipo_experiencia": "cultural"
+}
+
+### Eliminar usuario
+DELETE http://localhost:8081/api/usuarios/1
